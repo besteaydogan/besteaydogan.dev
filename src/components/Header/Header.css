@@ -1,0 +1,11 @@
+.site-header {
+  padding-top: 168px;
+  padding-bottom: 108px;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    padding-top: 92px;
+    padding-bottom: 80px;
+  }
+}

@@ -1,0 +1,8 @@
+.projects {
+  margin-bottom: var(--section-spacing);
+}
+
+.projects__list {
+  margin-top: var(--section-spacing);
+  border-bottom: 1px solid var(--color-border);
+}
